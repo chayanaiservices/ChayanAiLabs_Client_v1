@@ -1,3 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.howItWorksSwiper {
+  width: 100%;
+  position: relative;
+}
+
+.howItWorksSwiper .swiper-wrapper {
+  height: fit-content !important;
+  width: 100% !important;
+}
+
+.howItWorksSwiper .swiper-pagination {
+  display: flex !important;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 14px;
+  position: absolute !important;
+  bottom: 0 !important;
+  left: 0 !important;
+  width: auto !important;
+}
+
+.howItWorksSwiper .swiper-pagination-bullet {
+  width: 44px !important;
+  height: 44px !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #64748b;
+  background: #ffffff !important;
+  border: 1px solid #e2e8f0;
+  opacity: 1 !important;
+  margin: 0 !important;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);
+}
+
+.howItWorksSwiper .swiper-pagination-bullet-active {
+  color: #ffffff !important;
+  background: linear-gradient(135deg, #8f0d2f, #b1123a) !important;
+  border-color: #b1123a !important;
+  box-shadow: 0 0 24px rgba(177, 18, 58, 0.25);
+}
+
+/* Trust Marquee Smooth Animation */
+.marquee-left {
+  animation: marqueeLeft 36s linear infinite;
+}
+
+.marquee-right {
+  animation: marqueeRight 38s linear infinite;
+}
+
+.marquee-left:hover,
+.marquee-right:hover {
+  animation-play-state: paused;
+}
+
+@keyframes marqueeLeft {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes marqueeRight {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+/* Better performance */
+.marquee-left,
+.marquee-right {
+  will-change: transform;
+}
