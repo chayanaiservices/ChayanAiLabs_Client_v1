@@ -1,15 +1,17 @@
 import React from "react";
 import { Routes, Route } from "react-router-dom";
 import Home from "./pages/Home";
-import productRoutes from "./pages/ProductRoutes";
+import docsRoutes from "./pages/DocsRoutes";
 import Footer from "./components/footer";
+import ScrollToTop from "./components/ScrollToTop";
 
 const App = () => {
   return (
     <>
+      <ScrollToTop />
       <Routes>
         <Route path="/" element={<Home />} />
-        {productRoutes}
+        {docsRoutes}
       </Routes>
 
       <Footer />

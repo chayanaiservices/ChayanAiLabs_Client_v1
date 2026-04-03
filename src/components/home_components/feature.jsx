@@ -5,7 +5,7 @@ const Feature = () => {
   return (
     <section
       id="features"
-      className="relative py-24 px-4 bg-gradient-to-b from-[#09090C] via-[#101015] to-[#16161C] scroll-mt-24 select-none overflow-hidden"
+      className="relative py-24 px-4 bg-gradient-to-b from-[#09090C] via-[#101015] to-[#16161C] scroll-mt-34 select-none overflow-hidden"
     >
       {/* Premium background glows */}
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[420px] h-[420px] bg-[#B1123A]/16 blur-[90px] rounded-full pointer-events-none" />

@@ -3,46 +3,46 @@ import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 
 const Products = () => {
-  const products = [
+  const Documents = [
     {
       title: "Business Analytics Dashboard",
       tag: "Analytics",
-      link: "/products/business-analytics-dashboard",
+      link: "/docs/business-analytics-dashboard",
       image:
         "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&h=800&auto=format&fit=crop&q=60",
     },
     {
       title: "AI-Powered Insights",
       tag: "AI Insights",
-      link: "/products/ai-powered-insights",
+      link: "/docs/ai-powered-insights",
       image:
         "https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&h=800&auto=format&fit=crop&q=60",
     },
     {
       title: "Market Trend Intelligence",
       tag: "Market Trends",
-      link: "/products/market-trend-intelligence",
+      link: "/docs/market-trend-intelligence",
       image:
         "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&h=800&auto=format&fit=crop&q=60",
     },
     {
       title: "Customer & Sales Analytics",
       tag: "Customer Intelligence",
-      link: "/products/customer-sales-analytics",
+      link: "/docs/customer-sales-analytics",
       image:
         "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?w=1200&h=800&auto=format&fit=crop&q=60",
     },
     {
       title: "Reports & Export Hub",
       tag: "Reporting",
-      link: "/products/reports-export-hub",
+      link: "/docs/reports-export-hub",
       image:
         "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1200&h=800&auto=format&fit=crop&q=60",
     },
     {
       title: "Forecasting & Predictions",
       tag: "Forecasting",
-      link: "/products/forecasting-predictions",
+      link: "/docs/forecasting-predictions",
       image:
         "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1200&h=800&auto=format&fit=crop&q=60",
     },
@@ -75,7 +75,7 @@ const Products = () => {
   return (
     <section
       id="products"
-      className="relative py-24 bg-gradient-to-b from-white via-[#fafafa] to-[#f5f5f7] scroll-mt-24 select-none overflow-hidden"
+      className="relative py-24 bg-gradient-to-b from-white via-[#fafafa] to-[#f5f5f7] scroll-mt-34 select-none overflow-hidden"
     >
       {/* subtle glow */}
       <div className="absolute top-10 left-10 w-72 h-72 bg-[#B1123A]/10 blur-[100px] rounded-full pointer-events-none" />
@@ -116,7 +116,7 @@ const Products = () => {
           viewport={{ once: true, amount: 0.15 }}
           className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3"
         >
-          {products.map((item, index) => (
+          {Documents.map((item, index) => (
             <motion.div key={index} variants={itemVariants}>
               <Link
                 to={item.link}

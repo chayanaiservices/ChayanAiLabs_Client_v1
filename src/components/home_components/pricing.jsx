@@ -79,7 +79,7 @@ const Pricing = () => {
     return (
         <section
             id="pricing"
-            className="relative py-24 bg-gradient-to-b from-white via-[#fafafa] to-[#f5f5f7] overflow-hidden scroll-mt-24 select-none"
+            className="relative py-24 bg-gradient-to-b from-white via-[#fafafa] to-[#f5f5f7] overflow-hidden scroll-mt-34 select-none"
         >
             {/* subtle background glow */}
             <div className="absolute top-16 left-10 w-64 h-64 bg-[#B1123A]/6 blur-[90px] rounded-full pointer-events-none" />

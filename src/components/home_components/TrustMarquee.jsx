@@ -86,7 +86,7 @@ const TrustMarquee = () => {
   return (
     <section
       id="trust"
-      className="relative py-24 bg-gradient-to-b from-[#f7f7f8] via-white to-[#f8f8fa] overflow-hidden scroll-mt-24 select-none"
+      className="relative py-24 bg-gradient-to-b from-[#f7f7f8] via-white to-[#f8f8fa] overflow-hidden scroll-mt-34 select-none"
     >
       {/* background glow */}
       <div className="absolute top-10 left-10 w-72 h-72 bg-[#B1123A]/7 blur-[85px] rounded-full pointer-events-none" />

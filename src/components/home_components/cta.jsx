@@ -5,7 +5,7 @@ const CTASection = () => {
   return (
     <section
       id="cta"
-      className="relative overflow-hidden bg-gradient-to-b from-[#f8f8fa] via-white to-[#fff6f8] py-24 scroll-mt-24 select-none"
+      className="relative overflow-hidden bg-gradient-to-b from-[#f8f8fa] via-white to-[#fff6f8] py-24 scroll-mt-34 select-none"
     >
       {/* Softer premium glow */}
       <div className="pointer-events-none absolute left-[-60px] top-10 h-64 w-64 rounded-full bg-[#B1123A]/8 blur-[90px]" />

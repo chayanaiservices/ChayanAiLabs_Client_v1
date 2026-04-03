@@ -44,7 +44,7 @@ const FAQ = () => {
   return (
     <section
       id="faqs"
-      className="relative py-24 bg-gradient-to-b from-white via-[#fafafa] to-[#f5f5f7] overflow-hidden scroll-mt-24 select-none"
+      className="relative py-24 bg-gradient-to-b from-white via-[#fafafa] to-[#f5f5f7] overflow-hidden scroll-mt-34 select-none"
     >
       {/* subtle premium glow */}
       <div className="absolute top-10 left-10 w-72 h-72 bg-[#B1123A]/8 blur-[95px] rounded-full pointer-events-none" />

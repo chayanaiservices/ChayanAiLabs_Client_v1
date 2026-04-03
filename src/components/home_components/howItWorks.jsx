@@ -37,7 +37,7 @@ const HowItWorks = () => {
     return (
         <section
             id="howitworks"
-            className="relative py-24 bg-gradient-to-b from-white via-[#f8f8fa] to-[#f4f4f6] overflow-hidden scroll-mt-24 select-none"
+            className="relative py-24 bg-gradient-to-b from-white via-[#f8f8fa] to-[#f4f4f6] overflow-hidden scroll-mt-34 select-none"
         >
             {/* subtle background glow */}
             <div className="absolute top-16 left-10 w-64 h-64 bg-[#B1123A]/8 blur-[95px] rounded-full pointer-events-none" />
